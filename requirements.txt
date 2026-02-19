@@ -1,0 +1,4 @@
+# No external dependencies needed — Sharby uses only Python standard library!
+# All input handling uses ctypes + Win32 API directly.
+# All networking uses the built-in socket module.
+# GUI uses tkinter (bundled with Python on Windows).
